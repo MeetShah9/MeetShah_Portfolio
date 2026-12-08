@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meet Shah — Applied Data Science</title><meta name="description" content="Meet Shah’s applied data science portfolio at the University of Victoria. Explore music discovery, language models and data quality."><style>*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:75px}body{margin:0;color:#211d25;background:#fffdf9;font:16px/1.55 "Helvetica Neue",Arial,sans-serif;--purple:#7542d6;--line:#e9e3e3}a,button{color:inherit;text-decoration:none;font:inherit;cursor:pointer}button{border:0;background:none;padding:0;text-align:left}a:hover,.links a.active{color:var(--purple)}svg{width:23px;height:23px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}.wrap{width:85%;max-width:1260px;margin:auto}header{position:sticky;top:0;background:#fffdf9f2;backdrop-filter:blur(16px);z-index:5;border-bottom:1px solid var(--line)}nav,.links,.actions,.contact,.btn,.location,.heading,.more,.bottom{display:flex;align-items:center}nav{height:83px;gap:46px;font-weight:500;font-size:15px}.logo{font-size:32px;letter-spacing:-2.7px;font-weight:800;margin-right:auto}h1 span,h2 span,.logo span{color:var(--purple)}.links{gap:38px}.contact,.btn{gap:10px;border:1px solid #302a33;padding:10px 20px;border-radius:30px;font-size:15px;font-weight:500}.contact svg,.more svg,.location svg{width:18px;height:18px}.contact:hover{border-color:var(--purple)}.menu{display:none}.hero{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 85% 65%,#f1e6ff70,transparent 63%);border-bottom:1px solid var(--line)}#wave{position:absolute;right:0;top:0;width:68%;height:100%;z-index:-1}.intro{padding:clamp(84px,8vw,135px) 0 clamp(90px,8.6vw,145px);width:49%;max-width:575px}.location{gap:7px;font-size:15px;color:#5b525e}.location svg{color:var(--purple)}h1,h2,h3,p{margin:0}h1{font-size:clamp(64px,8.1vw,120px);line-height:1.07;letter-spacing:-.078em;margin:17px 0 21px -0.05em;font-weight:600;white-space:nowrap}p{color:#564f59;line-height:1.63}.intro p{font-size:clamp(18px,1.48vw,22px);max-width:26em;letter-spacing:-.018em}.actions{gap:23px;margin-top:33px}.actions a{display:flex;align-items:center}.btn{background:#26212b;color:white;padding:13px 25px;margin-right:7px}.btn:hover{background:var(--purple);border-color:transparent;color:white}.section{padding:68px 0 80px;border-bottom:1px solid var(--line)}h2{font-size:clamp(35px,3.5vw,54px);font-weight:550;letter-spacing:-.057em;line-height:1.14}.heading{justify-content:space-between}.more{font-size:15px;gap:9px}.cards,.bio{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px;align-items:start}.cards{align-items:stretch;gap:clamp(16px,2vw,32px)}
+.cards button{display:flex;flex-direction:column;background:#fffefd;overflow:hidden;border:1px solid #ebe4e6;border-radius:20px;box-shadow:0 5px 18px #25204007;transition:transform .3s,box-shadow .3s}
+.cards button:is(:hover,:focus-visible){transform:translateY(-6px);box-shadow:0 16px 42px #241c5017}
+.cover{overflow:hidden;display:block;aspect-ratio:1.52;width:100%}.cover canvas{display:block;width:100%;height:100%;image-rendering:pixelated;transition:transform .55s}
+.cards button:is(:hover,:focus-visible) canvas{transform:scale(1.065)}
+.cardText{display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:clamp(19px,1.8vw,29px)}
+.cardText small{color:#70449c;font:500 14px/1.5 "Helvetica Neue",Arial,sans-serif}
+.cardText strong{font-size:clamp(24px,2vw,32px);line-height:1.13;letter-spacing:-.046em;margin:12px 0}
+.summary{color:#564f59;line-height:1.58;margin-bottom:26px}
+.view{font-size:15px;font-weight:550;margin-top:auto;border-bottom:1px solid #c7baef;color:#6736b3}
+#motion{position:absolute;bottom:5%;right:7.5%;border:1px solid #dcd7ed;background:#ffffffdb;color:#584297;border-radius:50%;width:36px;height:36px;display:grid;place-items:center}
+#motion svg{width:18px;height:18px;stroke-width:2.5}#motion:hover{background:#f3ebff}
+small{font:500 13px/1.5 ui-monospace,monospace;color:#615676}h3{font-size:clamp(22px,1.75vw,28px);line-height:1.25;letter-spacing:-.04em;margin:9px 0}
+.timeline ol{list-style:none;margin:42px 0 0;padding:0}
+.timeline li{position:relative;display:flex;gap:24px;padding-bottom:36px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li:not(:last-child):before{content:"";position:absolute;top:65px;bottom:9px;left:27px;width:2px;background:#dedbe8}
+.mark{display:grid;place-items:center;flex:none;width:56px;height:56px;border-radius:13px;font-size:18px;font-weight:700;letter-spacing:-1px;background:#173b68;color:#fff}
+.mark.niq{background:#302785}.mark.acs{background:#065f55}.mark.nu{background:#a53922}
+.entry{flex:1}.entry h3{margin:0 0 6px}.entry header{position:static;display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 20px;border-bottom:0;background:none;backdrop-filter:none}
+.entry time{font-size:15px;color:#6b606e}.org{font-size:17px;color:#363442;font-weight:500}
+.entry p{max-width:760px;margin-top:10px}
+.timeline li+li .entry{position:relative}.timeline li+li .entry:before{content:"";position:absolute;top:-18px;left:0;right:0;height:1px;background:var(--line)}
+.bio{grid-template-columns:1fr 1fr;gap:8%}.bio p,article p{margin:14px 0}.bio p{font-size:18px}footer{padding:75px 0 30px;background:#f6f0fa}footer p{margin:20px 0}.email{font-size:clamp(19px,2vw,32px);letter-spacing:-.04em;border-bottom:1px solid}.bottom{gap:24px;font-size:14px;margin-top:70px}.bottom a:first-child{margin-right:auto}dialog{background:#fffdfb;width:min(680px,94%);max-height:88dvh;border:none;padding:0;border-radius:22px;color:inherit;overscroll-behavior:contain}dialog::backdrop{background:#11102299;backdrop-filter:blur(6px)}body:has(dialog[open]){overflow:hidden}article{padding:44px}article h2{font-size:38px;margin:15px 0}article h3{margin-top:26px;font-size:22px}article a{color:#5634bf;text-decoration:underline;text-underline-offset:4px}.close{position:sticky;float:right;right:14px;top:14px;background:#f3edf7;border-radius:50%;width:36px;height:36px;text-align:center;font-size:25px;z-index:2;line-height:1}@media(max-width:950px){.wrap{width:89%}.intro{width:54%}.intro p{font-size:17px}.links{gap:24px}nav{gap:25px}.cards{gap:16px}.bio{gap:5%}}
+@media(max-width:740px){nav{height:68px;gap:19px}.menu{display:block;font-size:23px}.links{display:none;position:absolute;top:100%;left:0;width:100%;background:#fffdf9;padding:22px 6%;border-bottom:1px solid var(--line)}.links.show{display:flex;justify-content:space-between;gap:10px}.contact{padding:7px 14px;font-size:14px}.intro{width:100%;padding:55px 0 0}.intro p{max-width:440px}.location{font-size:14px}h1{font-size:clamp(52px,14vw,84px);margin:14px 0}.actions{margin-top:23px;gap:19px}.btn{padding:11px 20px}.hero{padding-bottom:clamp(210px,59vw,320px)}#wave{width:118%;height:clamp(245px,72vw,370px);top:auto;bottom:-4%}.section{padding:43px 0 50px}.cards,.bio{grid-template-columns:1fr;gap:32px;margin-top:27px}.timeline li{gap:15px}.mark{width:44px;height:44px;font-size:15px}.timeline li:not(:last-child):before{left:21px;top:53px}.entry header{display:block}.entry h3{font-size:21px}.entry time{font-size:14px}.org{font-size:16px}.timeline ol{margin-top:28px}.more{font-size:0;gap:0}.more svg{width:25px;height:25px}#motion{bottom:14px;right:5%}.bio p{font-size:16px}.bottom{gap:15px}article{padding:34px 22px}article h2{font-size:32px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+::selection{background:#e8d7fb;color:#211d25}:focus-visible{outline:3px solid #7542d6;outline-offset:4px}.close:hover{background:#e9dcf8}.cards button:is(:hover,:focus-visible) .view{color:#572699;border-color:currentColor}
+
+#roles li{display:grid;grid-template-columns:175px 56px minmax(0,1fr);column-gap:24px;align-items:start;padding-bottom:50px}
+#roles li:last-child{padding-bottom:0}
+#roles li:not(:last-child):before{left:226px;bottom:9px}
+#roles li+li .entry:before{top:-25px}
+.period{display:flex;flex-direction:column;text-align:right;align-items:flex-end;gap:4px;padding-top:2px;color:#675f6c;font-size:15px}
+.period strong{font-size:18px;color:#362a47;letter-spacing:-.035em}
+#roles .entry h3{margin:0 0 3px}#roles .org{color:#6940a2;font-weight:550}
+.focus,.evidence{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px}.focus span{font-weight:500;color:#563384;background:#f1eafa;border-radius:12px;padding:4px 11px;font-size:14px}
+.evidence{gap:8px 20px;margin-top:24px}.mock{display:flex;align-items:center;gap:14px;width:100%}.mock progress{flex:1;min-width:0;accent-color:#23704a}
+.tokens code.shared{background:#6433b3;color:#fff}.choices{margin:12px 0}
+@media(max-width:740px){
+ #roles li{grid-template-columns:44px minmax(0,1fr);column-gap:15px;row-gap:7px;padding-bottom:40px}
+ #roles li:not(:last-child):before{left:21px}
+ #roles .mark{grid-column:1;grid-row:1/3}
+ #roles .entry{grid-column:2;grid-row:2}
+ #roles li+li .entry:before{display:none}
+ .period{grid-column:2;grid-row:1;flex-direction:row;align-items:baseline;flex-wrap:wrap;font-size:14px;text-align:left;gap:0 8px;padding:0}
+ .period strong{font-size:14px;font-weight:550;color:#6940a2}
+ .focus{gap:5px}.focus span{padding:3px 8px}
+}
+
+.logo{display:inline-flex;align-items:baseline;line-height:1.1}.logo b,.logo span{display:inline-block;transform-origin:center bottom;font-weight:800}
+[data-case="0"] .cover{background:radial-gradient(ellipse at 58% 48%,#164f46,#062b29 66%,#071f21)}
+[data-case="1"] .cover{background:radial-gradient(ellipse at 48% 50%,#7d3029,#471c28 69%,#301727)}
+[data-case="2"] .cover{background:radial-gradient(ellipse at 48% 54%,#392477,#1c1647 72%,#151331)}
+.still .cover canvas{transition:none}.still .cards button:is(:hover,:focus-visible) canvas{transform:none}
+.entry{min-width:0}.entry p strong{color:#49277d}.cgpa{display:inline-block;vertical-align:middle;margin-left:12px;padding:3px 11px;color:#573287;background:#f0e8fd;border-radius:18px;font-size:14px;font-weight:600}
+.courses{margin-top:19px}.courses h4{font-size:15px;margin:0 0 6px;font-weight:600;color:#433b4b}.courses>div{display:flex;flex-wrap:wrap;gap:6px 0;max-width:920px;color:#554e5a}
+.courses span{display:inline-block;line-height:1.45}.courses span:not(:last-child):after{content:'·';font-weight:bold;color:#9866dc;margin:0 10px}
+
+#schools li{padding-bottom:54px}#schools li:last-child{padding-bottom:0}#schools li+li .entry:before{top:-27px}
+.volunteer{border-left:2px solid #b797f7;padding-left:18px;margin-top:22px}.volunteer strong,.volunteer span{display:block}.volunteer strong{font-size:18px;letter-spacing:-.02em}.volunteer span{font-size:14px;color:#653da3}.volunteer p{font-size:16px;margin:6px 0 0}
+@media(max-width:740px){.links.show{flex-wrap:wrap;font-size:14px}.courses>div{display:block}.courses span{display:block;font-size:15px;margin-top:6px}.courses span:not(:last-child):after{content:none}.cgpa{margin:6px 0 0;display:table}.bio{gap:25px}}
+
+
+@media (any-pointer: fine) {
+ :root { --note: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABkAAAAmCAYAAAAxxTAbAAAArUlEQVR4nO3V0QqAIAwF0H1H1Mf06v//j9GDYMNNN6+Y4GBPkacb1CUyTmRjvb8JuEP4LByahsAhDYFBEgJN1IJ0QyXkuE5sIgvihiQkLSSR9J3kEMfM0FQkDcfehSHp2nCEsj/0UKSUaAhCrHNMgAXpmo1spB+Jygz7nUN7XXpaCMIPr72ivBGbEK0jtARrIC2Hr4mUavV/CAndXFtX83kQE2BJ5EqgYaXxnPcAU/XVkob98YAAAAAASUVORK5CYII=") 12 1; --spark: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABkAAAAmCAYAAAAxxTAbAAAAsElEQVR4nO3V0Q2AIAwE0M7hIA7gNC7gqq6D8YMEG1poOYIkNOmXkeeZ6BEZJ7Cx3l8FXMf9WTg0DIFDGgKDJASaqAZphnLIvp3YRBbEDUlIXEgi6TtJIY6ZoaFIHI69C0Pite4IJX/orkguUReEWOeYAAvSNAtZSDsSlOn2O4f2uvS0EIQfXnpFaSNWIVpHaAnmQGoOnxPJ1er/EBK6ubSu5vMgJsCSyJVAw3LjOe8Bu2mPN3m+KTAAAAAASUVORK5CYII="); --note-link: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABkAAAAmCAYAAAAxxTAbAAAAsElEQVR4nO3V0Q2AIAwE0M7hIA7gNC7gqq6D8YMEG1poOYIkNOmXkeeZ6BEZJ7Cx3l8FXMf9WTg0DIFDGgKDJASaqAZphnLIvp3YRBbEDUlIXEgi6TtJIY6ZoaFIHI69C0Pite4IJX/orkguUReEWOeYAAvSNAtZSDsSlOn2O4f2uvS0EIQfXnpFaSNWIVpHaAnmQGoOnxPJ1er/EBK6ubSu5vMgJsCSyJVAw3LjOe8Bu2mPN3m+KTAAAAAASUVORK5CYII=") 12 1; }
+ html,body,body *,dialog::backdrop { cursor: var(--note), auto; }
+ :is(a,button,summary,[role="button"]), :is(a,button,summary,[role="button"]) * { cursor: pointer; }
+}
+.note-particle{pointer-events:none!important;user-select:none;-webkit-user-select:none;position:fixed;z-index:2147483646;display:block;width:11px;height:17px;image-rendering:pixelated;background:var(--spark) center/contain no-repeat;transform-origin:center;will-change:transform,opacity}
+.note-particle.trail{width:7px;height:11px}
+
+.actions a[aria-label]{position:relative;justify-content:center;min-width:44px;min-height:44px;margin-inline:-10px;border-radius:50%}
+.actions a[aria-label]:hover,.actions a[aria-label]:focus-visible{background:#f1eafa;color:var(--purple)}
+.actions a[aria-label] svg,.actions a[aria-label] use{pointer-events:none}
+.bottom a[target="_blank"]{display:inline-flex;align-items:center;min-height:44px}
+/* Direct interactions */
+:is(a,button,summary,input[type=range]),:is(a,button,summary) *{cursor:pointer!important}
+:is(a,button,summary,input[type=range]){touch-action:manipulation;-webkit-tap-highlight-color:#7542d62e}
+:is(a,button,summary):focus-visible{outline:3px solid #7542d6;outline-offset:3px}
+:is(a,button,summary):active{filter:brightness(.86);scale:.965}
+.links a,.bottom a,.more,.logo,.email,.menu{position:relative;border-radius:8px}
+.links a,.bottom a,.more,.logo,.email{display:inline-flex;align-items:center;min-height:44px}
+.links a{padding:0 10px;margin:0 -10px}
+:is(.links a,.bottom a,.more,.logo,.email,.menu,.actions a[aria-label]):is(:hover,:focus-visible){background:#ede4ff;box-shadow:0 0 0 5px #ede4ff;color:#54239f}
+.contact:hover,.contact:focus-visible,.btn:focus-visible{background:#7542d6;color:white}
+:is(.contact,.btn,.more,.logo,.bottom a,.email,.evidence a,.actions a[aria-label],.menu,.close,#motion,.seeds button,#again)::after{content:"";position:absolute;inset:-5px;border-radius:inherit}
+.contact,.btn,.evidence a,.seeds button,#again{position:relative}
+.actions a[aria-label]{margin-inline:-5px}
+.actions a[aria-label]::after{inset:-4px}
+.cards button:is(:hover,:focus-visible){outline:2px solid #7542d6;outline-offset:2px;transform:translateY(-2px)}
+.cards button .view{display:inline-flex;padding:9px 17px;align-items:center;border:1px solid #d5c3f0;background:#f6f0ff;color:#6430aa;border-radius:24px;min-height:44px}
+.cards button:is(:hover,:focus-visible) .view{color:#fff;background:#6932c2;border-color:#6932c2}
+.cards button:active{transform:translateY(0)}
+.close,#motion,.menu{min-width:44px;min-height:44px;text-align:center}
+.close:hover,#motion:hover,.close:focus-visible,#motion:focus-visible{background:#6932c2;color:white}
+dialog{width:min(716px,95%)}article{padding:35px 38px 30px}article>small{display:block;padding-right:32px}article h2{font-size:clamp(28px,4vw,38px);margin:11px 0}article>p{margin:10px 0}
+.evidence{gap:14px;margin:18px 0 24px}
+.evidence a{min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:11px 17px;border-radius:12px;background:#f4eefe;color:#56269d;font-size:15px;font-weight:550;text-decoration:none;border:1px solid #dfd0fc;transition:background .16s,box-shadow .16s}
+.evidence a:first-child{background:#24202c;color:white;border-color:#24202c}.evidence svg{width:20px;height:20px;pointer-events:none}
+.evidence a:is(:hover,:focus-visible){background:#6731bd;color:white;border-color:#6731bd;box-shadow:0 0 0 4px #e5d7ff}
+.scene{border-radius:18px;overflow:hidden;margin-top:18px;padding:22px 26px;isolation:isolate}
+.scene small{display:block;font:14px/1.5 "Helvetica Neue",Arial,sans-serif}
+.viewer{color:#fff;background:radial-gradient(ellipse at 5% 0%,#19574b,transparent 76%),#092725}
+.pane,.scrubber,.writerfoot,.seeds{display:flex;align-items:center;gap:13px}
+.disc{width:44px;height:44px;background:radial-gradient(circle,#142925 7%,#92f6c9 8% 28%,transparent 29%),repeating-radial-gradient(circle,#151b1a 0 2px,#35403d 2px 3px);border-radius:50%;box-shadow:0 0 0 1px #ffffff40}
+.viewer small{color:#b8dfd1}.window{height:150px;overflow:hidden;margin:10px 0;mask-image:linear-gradient(transparent,black 23%,black 77%,transparent)}
+#strip{transition:transform .27s ease-out}#strip div{font-size:clamp(16px,2vw,22px);letter-spacing:-.025em;font-weight:600;height:50px;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.12;color:#c7e8de9c}
+#strip .lit{color:#9affd0;background:#ffffff0e;border-radius:10px}
+.viewer label,.prompt{font-weight:550;font-size:15px}.scrubber input{width:100%;min-width:0;height:42px;accent-color:#83f9c3;margin:0}.scrubber output{min-width:47px;text-align:right;font-size:14px}
+.writer{background:linear-gradient(130deg,#ffdfbd,#ffc6aa);color:#49251e}
+.seeds{flex-wrap:wrap;margin-top:12px}.writer button{background:#fff8f0;color:#703427;padding:10px 16px;border-radius:24px;min-height:44px;font-size:15px;font-weight:550}
+.writer button[aria-pressed=true],#again{background:#632e28;color:white}
+.writer button:hover,#again:hover{background:#933d29;color:white;box-shadow:0 0 0 3px #fff5e8}
+.paper{background:#fffaf1;padding:22px;min-height:124px;font:clamp(23px,3.3vw,32px)/1.22 Georgia,serif;letter-spacing:-.025em;border-radius:10px;box-shadow:0 4px 0 #b9684533;margin:18px 0}
+.paper b{color:#ac3e23;font-weight:400;font-style:italic}.paper i{display:inline-block;width:2px;height:.96em;vertical-align:middle;background:#bd4d28;margin-left:5px}
+.writerfoot{justify-content:space-between;flex-wrap:wrap}.writerfoot small{color:#653a30}
+.atlas{background:radial-gradient(ellipse at 65% 35%,#432c7a,#191532 86%);color:#fff}.atlas small{color:#cec5ed;margin-top:8px}
+.constellation{position:relative;height:clamp(200px,33vw,245px);margin:8px 0 12px;background-image:radial-gradient(#d4bbff32 1px,transparent 1px);background-size:16px 16px;border-radius:12px;overflow:hidden}
+.constellation svg{position:absolute;width:100%;height:100%;stroke:none;pointer-events:none}
+.star{position:absolute;translate:-50% -50%;display:grid;place-items:center;width:44px;height:44px;border-radius:50%}
+.star:before{content:'';width:13px;height:13px;background:var(--dot);box-shadow:0 0 15px var(--dot);border-radius:50%;transition:transform .18s}
+.star.near:before{outline:1px solid white;outline-offset:3px}.star[aria-pressed=true]:before{transform:scale(1.35);outline:2px solid white;outline-offset:4px}
+.star:is(:hover,:focus-visible){background:#ffffff32;outline:2px solid #fff}.mapResult{font-size:16px}.mapResult strong{font-size:20px}
+@media(max-width:740px){article{padding:28px 18px}.scene{padding:18px 14px}.links a{margin:0;padding:0 4px}.links.show{gap:4px;padding:10px 4%}.actions{gap:14px}.actions a[aria-label]{margin-inline:-4px}.actions .btn{margin-right:0;padding:10px 14px}.seeds{gap:12px}.writer button{padding:9px 12px;font-size:14px}.evidence a{flex:auto;padding-inline:12px}.bottom{flex-wrap:wrap}.constellation{height:218px}.email{max-width:100%;overflow-wrap:anywhere}}
+@media(max-width:380px){.actions{gap:9px;flex-wrap:wrap}.actions a[aria-label]{margin:0}.seeds{flex-wrap:wrap}.star{width:39px;height:39px}}
+@media(prefers-reduced-motion:reduce){#strip,.star:before{transition:none}}
+.popup{display:grid;grid-template-columns:150px 1fr;gap:22px;background:#111;border:1px solid #2a2a2a;padding:20px}
+.popup h4{margin:0 0 12px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#ddd}
+.pcol{text-align:center}.pcol h4{text-align:center}.pcol b{display:block;margin-top:12px;font-size:15px}.pcol small{color:#aaa}
+.art{display:block;aspect-ratio:1;border-radius:8px;background:radial-gradient(circle at 50% 50%,#f4f4f4 0 34%,transparent 35%),conic-gradient(from 40deg,#111,#777,#eee,#222,#999,#111)}
+.lcol{min-width:0;border-left:0}.lcol h4{padding-bottom:8px;border-bottom:1px solid #2b2b2b}
+.popup .window{height:190px;margin:0 0 10px;background:#0b0b0b;border-radius:6px;mask-image:linear-gradient(transparent,black 8%,black 90%,transparent)}
+.popup #strip{padding:8px 0}.popup #strip p{margin:0 0 18px;padding-left:14px;border-left:4px solid #2f4a37;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;line-height:1.6;color:#8a8a8a;transition:color .3s,border-color .3s}
+.popup #strip p.lit{color:#f2f2f2;border-color:#1ed760}
+.popup .note{display:block;color:#999;margin-top:6px}
+@media(max-width:740px){.popup{grid-template-columns:1fr}.pcol{display:flex;align-items:center;gap:12px;text-align:left}.pcol h4{display:none}.art{width:56px}.pcol b{margin:0}}
+</style></head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+<symbol id="git" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7A11.5 11.5 0 0 0 8.36 23.1c.57.1.78-.25.78-.56v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.71.08-.7.08-.7 1.16.09 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.3-5.24-1.28-5.24-5.7 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.64 1.59.24 2.76.12 3.05a4.46 4.46 0 0 1 1.19 3.08c0 4.43-2.7 5.4-5.26 5.69.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.79.56A11.5 11.5 0 0 0 12 .7Z"/></symbol>
+<symbol id="in" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.6 1.5h16.8a2.1 2.1 0 0 1 2.1 2.1v16.8a2.1 2.1 0 0 1-2.1 2.1H3.6a2.1 2.1 0 0 1-2.1-2.1V3.6a2.1 2.1 0 0 1 2.1-2.1ZM5 9h3v10H5Zm1.5-5a1.8 1.8 0 1 0 .01 3.6A1.8 1.8 0 0 0 6.5 4Zm4 5h2.9v1.4C15 7.7 19.5 8 19.5 13v6h-3v-5.2c0-3.2-3-3-3 .1V19h-3Z"/></symbol>
+</defs></svg>
+<header><nav class="wrap"><a class="logo" href="#home" aria-label="Meet Shah home"><b>M</b><b>S</b><span>.</span></a>
+<div class="links" id="links"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#about">About</a></div>
+<a class="contact" href="#contact">Get in touch <svg><use href="#mail"/></svg></a><button class="menu" aria-label="Toggle navigation" aria-controls="links" aria-expanded="false">☰</button></nav></header>
+<main id="home"><section class="hero"><canvas id="wave" aria-hidden="true"></canvas><button id="motion" aria-label="Pause animation" title="Pause animation"><svg viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></svg></button>
+<div class="wrap"><div class="intro"><div class="location"><svg><use href="#pin"/></svg>Victoria, BC, Canada</div>
+<h1>Meet Shah<span>.</span></h1>
+<p>I’m an Applied Data Science graduate student at the University of Victoria. I like finding patterns in the things I love most, especially music and football.</p>
+<div class="actions"><a class="btn" href="#projects">View projects</a><a href="https://github.com/MeetShah9" target="_blank" rel="noopener noreferrer" title="Open Meet Shah’s GitHub profile in a new tab" aria-label="GitHub (opens in a new tab)"><svg aria-hidden="true" focusable="false"><use href="#git"/></svg></a><a href="https://www.linkedin.com/in/meet-shah-463ba92b2/" target="_blank" rel="noopener noreferrer" title="Open Meet Shah’s LinkedIn profile in a new tab" aria-label="LinkedIn (opens in a new tab)"><svg aria-hidden="true" focusable="false"><use href="#in"/></svg></a><a href="mailto:shahmeet2109@gmail.com" aria-label="Email Meet"><svg><use href="#mail"/></svg></a></div></div></div></section>
+<section class="wrap section" id="projects"><div class="heading"><h2>Selected projects<span>.</span></h2><a class="more" href="https://github.com/MeetShah9?tab=repositories"><svg><use href="#git"/></svg>All repositories</a></div>
+<div class="cards">
+<button data-case="0" aria-haspopup="dialog"><span class="cover"><canvas id="art0" aria-hidden="true"></canvas></span><span class="cardText"><small>Chrome · Spotify Web API · Flask</small><strong>Spotify Lyrics Viewer</strong><span class="summary">A Chrome extension that shows lyrics for the current Spotify track and scrolls with playback.</span><span class="view">View project</span></span></button>
+<button data-case="1" aria-haspopup="dialog"><span class="cover"><canvas id="art1" aria-hidden="true"></canvas></span><span class="cardText"><small>TensorFlow · Streamlit</small><strong>Lyrics generation with LSTM</strong><span class="summary">A neural network that starts with a short phrase and predicts what word comes next.</span><span class="view">View project</span></span></button>
+<button data-case="2" aria-haspopup="dialog"><span class="cover"><canvas id="art2" aria-hidden="true"></canvas></span><span class="cardText"><small>OpenL3 · UMAP · Python</small><strong>Timbrelio</strong><span class="summary">An interactive map for exploring music by sound. See how I tested whether nearby tracks stay similar when projected onto a map.</span><span class="view">View project</span></span></button>
+</div></section>
+<section id="experience" class="section wrap"><h2>Experience<span>.</span></h2><p style="margin-top:12px;font-size:14px">Calendar months in each role as of December 2026</p><div class="timeline"><ol id="roles" aria-label="Employment history, most recent first"></ol></div></section><section class="section wrap" id="education"><h2>Education<span>.</span></h2><div class="timeline"><ol id="schools"></ol></div></section>
+<section id="about" class="section wrap"><h2>About me<span>.</span></h2><div class="bio">
+<div><h3>From Vadodara to Victoria</h3>
+<p>I grew up in Vadodara, Gujarat, and moved to Victoria, BC, for my master’s at UVic. I’ve been playing football since fifth grade and represented my university at two All India University tournaments.</p>
+<p>Give me a free afternoon and I’m usually up for a game or a long run. My best half marathon is 1:53, and I’m training for my first full marathon. I could talk about music and football for hours, so it’s probably no surprise that most of my side projects start with one of the two.</p></div>
+<div><h3>On campus and off the pitch</h3>
+<p>I was still finding my way around UVic when I started volunteering. It turned out to be a great way to meet people in a new city.</p>
+<div class="volunteer"><strong>UVic Welcome Week</strong><span>Volunteer · Campus orientation</span><p>I helped welcome new students to campus during my own first week at UVic.</p></div>
+<div class="volunteer"><strong>Vikes ThunderFest</strong><span>Volunteer · Campus athletics</span><p>I volunteered at UVic’s largest sporting event of the year. As a lifelong football fan, I loved being part of match day from the other side of the touchline.</p></div></div></div></section>
+</main><footer id="contact"><div class="wrap"><h2>Get in touch<span>.</span></h2><p>I’d love to hear about data science and analytics opportunities.</p><a class="email" href="mailto:shahmeet2109@gmail.com">shahmeet2109@gmail.com</a><div class="bottom"><a href="#home">© 2026 Meet Shah</a><a href="https://github.com/MeetShah9" target="_blank" rel="noopener noreferrer" title="Open Meet Shah’s GitHub profile in a new tab">GitHub</a><a href="https://www.linkedin.com/in/meet-shah-463ba92b2/" target="_blank" rel="noopener noreferrer" title="Open Meet Shah’s LinkedIn profile in a new tab">LinkedIn</a></div></div></footer>
+<dialog aria-labelledby="caseTitle"><button class="close" aria-label="Close project">×</button><article></article></dialog>
+<script>const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+function canvas(id){
+ const c=$(id),w=c.clientWidth,h=c.clientHeight,d=Math.min(devicePixelRatio||1,2)
+ c.width=w*d;c.height=h*d;const ctx=c.getContext('2d');ctx.scale(d,d);return [ctx,w,h]
+}
+const motion=$('#motion'), preference=matchMedia('(prefers-reduced-motion: reduce)')
+let paused=preference.matches,visible=true,frame=0,last=0,elapsed=0,ctx,w,h,groups
+function prepare(){
+ ;[ctx,w,h]=canvas('#wave')
+ const scale=Math.min(w/900,h/520)
+ let seed=270
+ const random=()=>((seed=seed*16807%2147483647)/2147483647)
+ groups=[]
+ for(let layer=0;layer<2;layer++){
+  const rows=layer?76:48,cols=Math.min(230,Math.max(104,Math.round(w/4)))
+  for(let j=0;j<rows;j++){
+   const t=j/rows
+   const row={t,layer,color:layer?(t<.27?'#6325cc':t<.55?'#7739e1':t<.8?'#9356ea':'#ac74f5'):'#a77cef',points:[]}
+   for(let i=0;i<=cols;i++){
+    const u=i/cols,scatter=random()**9*(layer?.21:.15)
+    const peak=Math.exp(-Math.pow((u-.69-.14*t)/.218,2))
+    const base=layer?.56+.225*t-.435*peak*(1.1-.9*t)+.115*Math.sin(11*u-1.9+2.9*t)+.05*Math.sin(6*u-2*t):.54+.19*t-.32*Math.sin(6.6*u-3.15+2.7*t)*(.35+u*.5)-.06*Math.sin(u*15-2*t)
+    const fade=Math.max(0,Math.min(1,(u-.06)/.34))
+    if(!fade)continue
+    row.points.push({x:(u+(random()-.5)*scatter*.45)*w,y:(base+(random()-.5)*scatter)*h,size:Math.max(1,scale*(layer?2.65:2.15))*(.7+.42*random()),alpha:fade*(layer?.93:.48)*(1-scatter*3)*(.62+.38*Math.sin(t*Math.PI)),phase:u*10+t*3.8,flutter:random()*6.28})
+   }
+   groups.push(row)
+  }
+ }
+ draw()
+}
+function draw(){
+ ctx.clearRect(0,0,w,h)
+ for(const row of groups){
+  ctx.fillStyle=row.color
+  const a=elapsed*(row.layer?1.25:-.91),drift=w*.008*Math.sin(a+row.t*5)
+  for(const p of row.points){
+   const y=p.y+h*(.038*Math.sin(p.phase-a)+.014*Math.sin(p.phase*1.7+a*1.6))+.82*Math.sin(p.flutter+elapsed*12)
+   ctx.globalAlpha=p.alpha
+   ctx.fillRect(p.x+drift,y,p.size,p.size)
+  }
+ }
+ ctx.globalAlpha=.6;ctx.strokeStyle='#8452c6'
+ for(const [x,y] of [[.35,.26],[.82,.14],[.9,.78],[.45,.86]]){ctx.beginPath();ctx.moveTo(x*w-5,y*h);ctx.lineTo(x*w+5,y*h);ctx.moveTo(x*w,y*h-5);ctx.lineTo(x*w,y*h+5);ctx.stroke()}
+}
+function tick(now){
+ if(now-last>=32){elapsed+=last?Math.min(.08,(now-last)/1000):0;last=now;draw()}
+ frame=requestAnimationFrame(tick)
+}
+function syncMotion(){
+ syncArt()
+ cancelAnimationFrame(frame);last=0
+ const label=paused?'Play animations':'Pause animations'
+ motion.title=label;motion.setAttribute('aria-label',label)
+ motion.querySelector('path').setAttribute('d',paused?'M8 5l11 7-11 7Z':'M9 6v12M15 6v12')
+ if(!paused&&visible&&!document.hidden)frame=requestAnimationFrame(tick)
+}
+motion.onclick=()=>{paused=!paused;syncMotion()}
+preference.addEventListener('change',()=>{paused=preference.matches;syncMotion()})
+document.addEventListener('visibilitychange',syncMotion)
+// Each cover is a small live pixel field. Only visible canvases are repainted.
+const plots=[0,1,2].map(i=>{
+ const el=$('#art'+i)
+ el.width=480;el.height=316
+ const pen=el.getContext('2d')
+ let seed=i+249
+ const rand=()=>((seed=seed*16807%2147483647)/2147483647)
+ const dust=Array.from({length:650},()=>[rand()*480,rand()*316,rand(),rand()*6.28])
+ const cloud=Array.from({length:4900},(_,n)=>[n%5,rand()*6.283,Math.pow(rand(),.62),rand()-.5,rand()-.5])
+ return {el,pen,dust,cloud,i,on:false}
+})
+const inks=[['#3a9e8d','#49dfac','#91ffce','#d8ffe8'],['#d05249','#fc8250','#ffb360','#ffe0a7'],['#8454e6','#b298ff','#85ceff','#e9daff']]
+function paint(plot,t){
+ const {pen:c,i,dust,cloud}=plot,pal=inks[i],{sin,cos,PI}=Math
+ c.clearRect(0,0,480,316)
+ function pixel(x,y,size,shade,alpha){
+  c.fillStyle=pal[shade];c.globalAlpha=alpha;c.fillRect(Math.round(x),Math.round(y),size,size)
+ }
+ for(const [x,y,r,a] of dust)pixel(x,y+3*sin(t+a),r>.83?2:1,2,.12+.25*r+.08*sin(a+t))
+ if(i===0){
+  // A moving band of dots, with a bright line passing through the field.
+  for(let k=0;k<53;k++){
+   const v=k/52
+   for(let j=-4;j<130;j++){
+    const x=j*4, u=x/480, phase=u*7.4+v*3.5-t*.88
+    const y=151+104*(v-.5)+62*sin(phase)+22*sin(phase*1.58+t+v*1.6)-35*(u-.5)
+    const glow=Math.pow(.5+.5*cos(6.28*v-t*1.4),5)
+    pixel(x+3*sin(v*6+t),y,glow>.72?3:2,glow>.76?3:k%6===0?2:1,.34+glow*.6)
+   }
+  }
+ }else if(i===1){
+  // Two streams repeatedly cross and separate, like a sequence unfolding.
+  for(let k=0;k<2;k++)for(let j=0;j<132;j++){
+   const u=j/131, a=u*8.8+t*.8+PI*k, x=u*516-18
+   for(let n=0;n<25;n++){
+    const v=n/24, b=a+v*1.16,depth=(cos(b)+1)/2
+    const y=155+sin(b)*(53+44*v)+25*(v-.5)-56*(u-.5)
+    pixel(x+v*15,y,depth>.63?3:2,depth>.83?3:depth>.55?2:k,.27+depth*.62)
+   }
+  }
+ }else{
+  // Five islands of points orbit slowly within the same field.
+  const sites=[[66,198,82,45],[160,99,85,45],[254,180,99,54],[366,81,75,36],[420,220,91,52]]
+  for(const [k,a,r,d,e] of cloud){
+   const [cx,cy,rx,ry]=sites[k], b=a+t*.24*(1-r)+k
+   const dx=rx*(r*cos(b)+d*.44),dy=ry*(r*sin(b)+e*.54)
+   const x=cx+dx+10*cos(t*.52+k),y=cy+dy-dx*.42+11*sin(t*.61+k)
+   pixel(x,y,r<.35?3:2,r<.26?3:k%2?2:1,.88-.48*r)
+  }
+ }
+ c.globalAlpha=1
+}
+let artFrame=0,artTime=0,artLast=0
+function artTick(now){
+ if(now-artLast>=40){
+  artTime+=artLast?Math.min(.1,(now-artLast)/1000):0
+  artLast=now
+  for(const p of plots)if(p.on)paint(p,artTime)
+ }
+ artFrame=requestAnimationFrame(artTick)
+}
+function syncArt(){
+ cancelAnimationFrame(artFrame);artLast=0
+ if(!paused&&!document.hidden&&plots.some(p=>p.on))artFrame=requestAnimationFrame(artTick)
+ document.documentElement.classList.toggle('still',paused)
+}
+const artObserver=new IntersectionObserver(entries=>{
+ for(const entry of entries){const p=plots.find(p=>p.el===entry.target);if(p)p.on=entry.isIntersecting}
+ syncArt()
+})
+plots.forEach(p=>{paint(p,0);artObserver.observe(p.el)})
+const logo=$('.logo')
+function hop(){
+ if(paused||!logo.animate)return
+ logo.getAnimations({subtree:true}).forEach(a=>a.cancel())
+ ;[...logo.children].forEach((glyph,i)=>glyph.animate([
+ {transform:'translateY(0)'},{transform:'translateY(2px) scale(1.09,.87)',offset:.16},
+ {transform:'translateY(-'+(i===2?13:8)+'px) rotate('+(i===0?-7:7)+'deg)',offset:.44},
+ {transform:'translateY(1px) scale(1.04,.92)',offset:.72},{transform:'translateY(-2px)',offset:.87},
+ {transform:'translateY(0)'}],{duration:630,delay:85*i,easing:'ease-in-out'}))
+}
+logo.addEventListener('pointerenter',hop)
+logo.addEventListener('focus',hop)
+logo.addEventListener('click',hop)
+hop()
+
+prepare();syncMotion()
+new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;syncMotion()}).observe($('#wave'))
+let resizing;addEventListener('resize',()=>{clearTimeout(resizing);resizing=setTimeout(prepare,100)})
+const roles=[
+['UVic Libraries','Work Study Student','Nov 2026–present','2 months','UVic',['Oral history','Interviewing','Community research'],'I work with UVic librarian Aditi Gupta on the South Asian Oral History Project. We interview people who came to Vancouver Island from South Asia around the 1970s, documenting their experiences of migration and the lives they built here.'],
+['University of Victoria','Teaching Assistant','Sep–Dec 2026','4 months','UVic',['Attention to detail','Meeting deadlines','Clear communication'],'I assess assignments for ECE 355, Microprocessor-Based Systems. I apply the same marking criteria across submissions and give students specific feedback they can use before the next assignment.'],
+['NielsenIQ','Data Processing Specialist','Jul–Dec 2025','6 months','NIQ',['Data analysis','Data quality','Data validation','Data entry'],'I coded and entered items into the database with <strong>over 97% accuracy</strong>. I also analyzed large datasets for inconsistencies, checked records against quality standards and trained new hires on validation procedures.'],
+['Arth Consultancy Services','Software Development Intern','May–Aug 2025','4 months','ACS',['Software engineering','App development','Chrome extensions'],'I independently designed, built and published a Chrome extension, taking it from the initial interface design through development and release.']]
+const tags=items=>items.map(s=>`<span>${s}</span>`).join('')
+$('#roles').innerHTML=roles.map(([org,role,date,tenure,mark,skills,description])=>`<li><div class="period"><span>${date}</span><strong>${tenure}</strong></div><span class="mark ${mark.toLowerCase()}" aria-hidden="true">${mark}</span><div class="entry"><header><h3>${role}</h3></header><div class="org">${org}</div><div class="focus">${tags(skills)}</div><p>${description}</p></div></li>`).join('')
+const schools=[
+ ['UVic','University of Victoria','MEng, Applied Data Science','Sep 2026–present',[
+ ['Core curriculum',['Optimization for Machine Learning','Algorithms and Data Models','Data Analysis and Pattern Recognition','Systems for Massive Datasets','Applied Data Analysis','Data Mining']],
+ ['Elective coursework',['Music Retrieval Techniques']]]],
+ ['NU','Navrachana University','BTech, Computer Science & Engineering','2021–Jun 2025',[
+ ['AI and data science',['Artificial Intelligence','Machine Learning','Computer Vision','Data Science Using Python','Big Data Analytics and Data Visualization']],
+ ['Computing and mathematics',['Data Structures and Algorithms','Database Management Systems','Object-Oriented Programming Using Python','Cloud Computing','Software Engineering','Linear Algebra','Calculus','Discrete Mathematics']]]]
+]
+$('#schools').innerHTML=schools.map(([mark,org,degree,date,groups],i)=>`<li><span class="mark ${mark.toLowerCase()}" aria-hidden="true">${mark}</span><div class="entry"><header><h3>${degree}</h3><time>${date}</time></header><div class="org">${org}${i?'<span class="cgpa">CGPA 8.44/10</span>':''}</div>${groups.map(([label,items])=>`<div class="courses"><h4>${label}</h4><div>${tags(items)}</div></div>`).join('')}</div></li>`).join('')
+const cases=[
+{
+ title:'Spotify Lyrics Viewer',meta:'Chrome extension · Spotify Web API · Flask',
+ goal:'Follow the words of a song in a small Chrome panel while you work in another tab.',
+ built:'I built a Chrome extension that reads the current track from Spotify and displays a scrolling lyrics panel. I kept the track lookup in a separate Flask service so the browser handles the display and the server handles requests.',
+ lesson:'A percentage through a track tells me how far to scroll, but it cannot tell me exactly when a singer starts a line. I learned to distinguish approximate scrolling from precise line timing.',
+ repo:'MeetShah9/Spotify-chrome-extension',links:'<a href="https://github.com/MeetShah9/Spotify-chrome-extension#-screenshots">Interface screenshots</a>'
+},
+{
+ title:'Lyrics generation with LSTM',meta:'BTech major project · TensorFlow · Streamlit',
+ goal:'Give the app a few words and it suggests how the line might continue, one word at a time.',
+ built:'I trained a bidirectional LSTM on sequences of words and built a Streamlit interface for entering a starting phrase and choosing the output length. The app uses the same word dictionary that the model learned during training.',
+ lesson:'A model can load successfully and still get meaningless input if the word IDs change. I learned to store the tokenizer with the trained weights and check the encoded input before debugging the network.',
+ repo:'MeetShah9/rnn-lyrics-generation',links:'<a href="https://github.com/MeetShah9/rnn-lyrics-generation#model-architecture">Model architecture</a>'
+},
+{
+ title:'Timbrelio',meta:'UVic · CSC 575 · Team project',
+ goal:'Browse music by sound. Each dot is a track. Nearby dots suggest what you might enjoy next.',
+ built:'I built a way to compare two methods of describing sound. I checked whether the same tracks stayed close together after we placed them on a flat map. I also fixed a CSV import bug that stripped leading zeros from track IDs and added a regression test.',
+ lesson:'A convincing cluster on a screen can hide a poor match. I learned to compare the neighbours before and after projection, and to verify that each ID still points to the same track across files.',
+ repo:'aaronforreal/Timbrelio',links:'<a href="https://github.com/aaronforreal/Timbrelio/pull/11">My evaluation work</a><a href="https://github.com/aaronforreal/Timbrelio/pull/12">Track ID fix</a>'
+}]
+const dialog=$('dialog')
+const stanzas=[['The sky turns pink above the harbour','A gull settles on the railing','The last ferry pulls away'],['Its wake spreads across the bay','The lights come on along the shore','And the evening hums below'],['Footsteps fade along the pier','Someone laughs and someone sings','The tide keeps time with everything'],['Night comes slowly, soft and wide','Every window glows with gold','Nothing here is in a hurry']]
+let lyricTimer
+function lyricsPreview(){
+ return `<div class="viewer scene popup"><div class="pcol"><h4>Now playing</h4><span class="art" aria-hidden="true"></span><b>Harbour Lights</b><small>Sample artist</small></div>
+ <div class="lcol"><h4>Lyrics</h4><div class="window"><div id="strip">${stanzas.map(st=>'<p>'+st.join('<br>')+'</p>').join('')}</div></div>
+ <div class="scrubber"><input id="scrub" aria-label="Track position" type="range" min="0" max="99" value="0"><output id="percent" for="scrub">0%</output></div>
+ <small class="note">Sample text. The panel scrolls with the song's progress. Drag to scrub.</small></div></div>`
+}
+function wireLyrics(){
+ const slider=$('#scrub')
+ function sync(){
+  const n=Math.min(stanzas.length-1,Math.floor(slider.value/25)),ps=$$('#strip p')
+  $('#strip').style.transform='translateY('+(-(ps[n].offsetTop-8))+'px)'
+  ps.forEach((p,i)=>p.classList.toggle('lit',i===n))
+  $('#percent').textContent=slider.value+'%'
+ }
+ slider.oninput=sync;sync()
+ clearInterval(lyricTimer)
+ if(!preference.matches)lyricTimer=setInterval(()=>{
+  if(!dialog.open||!slider.isConnected){clearInterval(lyricTimer);return}
+  if(paused||document.activeElement===slider)return
+  slider.value=(+slider.value+1)%100;sync()
+ },170)
+}
+const starters=[
+ ['The city',['wakes before the sun','glows beneath the clouds','falls quiet after midnight']],
+ ['The rain',['taps against the glass','stops just before sunrise','leaves the pavement shining']],
+ ['My feet',['carry me back home','find a familiar path','slow down by the water']]
+]
+function writerPreview(){
+ return `<div class="writer scene"><div class="prompt">Choose a beginning</div><div class="seeds">${starters.map(([s])=>'<button>'+s+'</button>').join('')}</div>
+ <div class="paper" aria-live="polite"><span id="seed"></span> <b id="ending"></b><i aria-hidden="true"></i></div>
+ <div class="writerfoot"><button id="again">Try another ending</button><small>Preset examples · No live model</small></div></div>`
+}
+function wireWriter(){
+ let seed=0,variant=0
+ function write(){
+  $$('.seeds button').forEach((b,i)=>b.setAttribute('aria-pressed',i===seed))
+  $('#seed').textContent=starters[seed][0]
+  const line=$('#ending')
+  line.textContent=starters[seed][1][variant]+'.'
+  if(!paused&&!preference.matches&&line.animate)line.animate([{opacity:0},{opacity:1}],{duration:350})
+ }
+ $$('.seeds button').forEach((b,i)=>b.onclick=()=>{seed=i;variant=0;write()})
+ $('#again').onclick=()=>{variant=(variant+1)%starters[seed][1].length;write()}
+ write()
+}
+const tracks=[
+ ['Dusk',15,28,'Soft piano'],['Clouds',35,18,'Soft piano'],['Mist',24,54,'Soft piano'],
+ ['Ember',46,52,'Acoustic guitar'],['Cedar',39,81,'Acoustic guitar'],['Fern',60,75,'Acoustic guitar'],
+ ['Pulse',73,33,'Electronic beats'],['Orbit',88,19,'Electronic beats'],['Neon',84,60,'Electronic beats']
+]
+function mapPreview(){
+ let stars=''
+ for(let i=0;i<220;i++){
+  const [,x,y]=tracks[i%tracks.length],a=i*2.4,r=(i%31)/31
+  stars+='<circle cx="'+(x*5+Math.sin(a)*r*65)+'" cy="'+(y*2.3+Math.cos(a)*r*39)+'" r="'+(1+i%3*.42)+'"/>'
+ }
+ return `<div class="atlas scene"><div class="prompt">Pick a dot to find similar tracks</div>
+ <div class="constellation"><svg aria-hidden="true" viewBox="0 0 500 230" preserveAspectRatio="none"><g fill="#c6acff" opacity=".42">${stars}</g><g id="rays"></g></svg>
+ ${tracks.map(([name,x,y],i)=>`<button class="star" style="left:${x}%;top:${y}%;--dot:${['#7af2d4','#ffb993','#c4acff'][Math.floor(i/3)]}" aria-label="${name}" title="${name}"></button>`).join('')}</div>
+ <div class="mapResult" aria-live="polite"></div><small>Illustrative map · Fictional tracks</small></div>`
+}
+function wireMap(){
+ const dots=$$('.star')
+ function pick(i){
+  const [name,x,y,genre]=tracks[i]
+  const near=tracks.map(([n,a,b],j)=>({j,n,a,b,d:Math.hypot((x-a)*5,(y-b)*2.3)})).filter(p=>p.j!==i).sort((a,b)=>a.d-b.d).slice(0,2)
+  dots.forEach((b,j)=>{b.setAttribute('aria-pressed',j===i);b.classList.toggle('near',near.some(p=>p.j===j))})
+  $('#rays').innerHTML=near.map(p=>`<line x1="${x*5}" y1="${y*2.3}" x2="${p.a*5}" y2="${p.b*2.3}" stroke="#fff" stroke-width="2" stroke-dasharray="5 4"/>`).join('')
+  $('.mapResult').innerHTML=`<strong>${name}</strong> · ${genre}<br>Closest on the map: <b>${near[0].n}</b> and <b>${near[1].n}</b>`
+ }
+ dots.forEach((b,i)=>b.onclick=()=>pick(i));pick(0)
+}
+function show(k){
+ const item=cases[k]
+ const preview=[lyricsPreview,writerPreview,mapPreview][k]()
+ $('article').innerHTML=`<small>${item.meta}</small><h2 id="caseTitle">${item.title}</h2><p>${item.goal}</p>
+ ${preview}
+ <div class="evidence"><a href="https://github.com/${item.repo}"><svg aria-hidden="true"><use href="#git"/></svg>View on GitHub</a></div>
+ <h3>${k===2?'My contribution':'What I built'}</h3><p>${item.built}</p><h3>What I learned</h3><p>${item.lesson}</p>`
+ $$('.evidence a').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer'})
+ ;[wireLyrics,wireWriter,wireMap][k]()
+ dialog.showModal();dialog.scrollTop=0
+}
+$$('[data-case]').forEach((el,i)=>el.onclick=()=>show(i))
+$('.close').onclick=()=>dialog.close()
+dialog.onclick=e=>{if(e.target===dialog)dialog.close()}
+function menu(on){$('.links').classList.toggle('show',on);$('.menu').setAttribute('aria-expanded',on);$('.menu').textContent=on?'×':'☰'}
+$('.menu').onclick=()=>menu(!$('.links').classList.contains('show'))
+$$('nav a').forEach(a=>a.onclick=()=>menu(false))
+addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)})
+addEventListener('scroll',()=>{let current=$$('.links a').filter(a=>$(a.hash).getBoundingClientRect().top<innerHeight*.4).pop();$$('.links a').forEach(a=>a.classList.toggle('active',current===a))},{passive:true})
+
+// Mouse-only feedback never captures a click or changes the browser's selection.
+let gesture=null
+const floating=new Set()
+function floatNote(x,y,dx,dy,tilt,trail=false){
+ if(paused||preference.matches||floating.size>=12)return
+ const particle=document.createElement('span')
+ particle.className='note-particle'+(trail?' trail':'')
+ particle.setAttribute('aria-hidden','true')
+ particle.style.left=(x-(trail?4:6))+'px'
+ particle.style.top=(y-(trail?12:9))+'px'
+ const host=dialog.open?dialog:document.body
+ host.append(particle)
+ floating.add(particle)
+ const fx=particle.animate([
+  {transform:'translate(0,0) scale(.55)',opacity:0},
+  {transform:'translate('+dx*.36+'px,'+dy*.38+'px) rotate('+tilt*.45+'deg) scale(1)',opacity:trail?.55:.94,offset:.24},
+  {transform:'translate('+dx+'px,'+dy+'px) rotate('+tilt+'deg) scale(.68)',opacity:0}
+ ],{duration:trail?340:560,easing:'ease-out'})
+ fx.onfinish=fx.oncancel=()=>{particle.remove();floating.delete(particle)}
+}
+document.addEventListener('pointerdown',e=>{
+ gesture=null
+ if(paused||preference.matches||e.pointerType!=='mouse'||e.button!==0||e.target.closest('#motion,input[type=range]'))return
+ gesture={id:e.pointerId,x:e.clientX,y:e.clientY,drag:false,time:e.timeStamp}
+},true)
+document.addEventListener('pointermove',e=>{
+ if(!gesture||gesture.id!==e.pointerId||!(e.buttons&1))return
+ const dist=Math.hypot(e.clientX-gesture.x,e.clientY-gesture.y)
+ if(dist>5)gesture.drag=true
+ if(dist<26||e.timeStamp-gesture.time<68||window.getSelection()?.isCollapsed!==false)return
+ floatNote(e.clientX,e.clientY,-5,-18,-17,true)
+ gesture.x=e.clientX;gesture.y=e.clientY;gesture.time=e.timeStamp
+},{passive:true,capture:true})
+document.addEventListener('pointerup',e=>{
+ const start=gesture
+ gesture=null
+ if(!start||start.id!==e.pointerId||start.drag||Math.hypot(e.clientX-start.x,e.clientY-start.y)>5)return
+ const dir=e.clientY<55?1:-1
+ for(const [dx,dy,r] of [[-24,32,-23],[1,48,9],[24,29,25]])floatNote(e.clientX,e.clientY,dx,dy*dir,r)
+},true)
+document.addEventListener('pointercancel',()=>{gesture=null})
+addEventListener('blur',()=>{gesture=null})
+</script></body></html>
